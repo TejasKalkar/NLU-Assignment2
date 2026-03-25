@@ -1,4 +1,4 @@
-# CSL 7640: Natural Language Understanding — Assignment 2
+# CSL 7640: Natural Language Understanding - Assignment 2
 
 **Student Name:** Tejas Kalkar  
 **Roll Number:** B23CM1051  
